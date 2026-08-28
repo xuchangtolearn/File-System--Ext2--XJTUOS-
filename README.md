@@ -1,3 +1,5 @@
+
+
 # 类Ext2文件系统
 基于Ext2的思想和算法，设计一个类Ext2的文件系统，实现Ext2文件系统的一个功能子集。并且用现有操作系统上的文件来代替硬盘进行硬件模拟。
 
@@ -28,6 +30,7 @@
       ...
       fclose(fp);
   }
+  ```
 
 
 ## 功能测试结果
@@ -38,7 +41,7 @@
 初始密码为666，若输入错误有一次重新输入密码的机会，两次输入都错误则退出文件系统
 
 ### 2.下面是通过help命令显示出的该文件系统可以实现的功能以及相应的命令
-<img width="415" alt="image" src="https://github.com/xuchangtolearn/File-System--Ext2--XJTUOS-/assets/147292722/a344eaee-e9a4-4b72-bddb-5834f6a691bc">
+<img width="415" alt="image" src="https://github.com/xuchangtolearn/File-System--Ext2--XJTUOS-/assets/147292722/a344eaee-9a4-4b72-bddb-5834f6a691bc">
 
 ### 3.ls：列出当前目录下所有项
 <img width="415" alt="image" src="https://github.com/xuchangtolearn/File-System--Ext2--XJTUOS-/assets/147292722/920e73e5-4ddf-4b9c-a6ac-015c9ea2c84b">
